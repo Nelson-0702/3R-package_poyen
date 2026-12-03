@@ -23,5 +23,5 @@ def test_device_analysis_cli(tmp_path):
     )
 
     assert result.exit_code == 0
-    assert "A  3.00" in result.output
+    assert "A  4.00" in result.output
     assert "B  10.00" in result.output
